@@ -16,7 +16,7 @@ public class Driver {
 		//Process them, Task- Find the cities starting with J
 		
 		for(String city : cities) {
-			if(city.startsWith("J")) {
+			if(city.startsWith("N")) {
 				System.out.println(city);
 			}
 		}

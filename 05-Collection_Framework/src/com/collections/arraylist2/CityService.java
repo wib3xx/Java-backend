@@ -17,6 +17,8 @@ public class CityService {
 		cities.add("Jammu");
 		cities.add("New Delhi");
 		cities.add("Gujarat");
+		cities.add("New Delhi");
+		cities.add("NCR");
 		return cities;
 	}
 }

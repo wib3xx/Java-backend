@@ -1,7 +1,7 @@
 package com.abs_cmbns_inf_movie_booking_sys;
 
 public class UPIMovie extends Book implements IPayment{
-
+    //extends is inheritence
 	@Override
 	public void pay() {
 		System.out.println("Payment done with UPI");

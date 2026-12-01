@@ -24,7 +24,7 @@ public class Driver {
 		
 		for(int index = 0; index< employeeName.size(); index++  ) {
 			String name = employeeName.get(index);
-			if(name.startsWith("S")) {
+			if(name.startsWith("M")) {
 				System.out.println(name);
 			}
 			
