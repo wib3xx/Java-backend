@@ -8,7 +8,7 @@ public class User {
 
 		System.out.println("Available Balance- Rs"+ account.checkBalance());
 		
-		account.transferAmount(500);
+		account.transferAmount(600);
 		System.out.println("Balance after Transfering- Rs."+ account.checkBalance());
 		
 		account.recieveAmount(1000);
