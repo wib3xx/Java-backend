@@ -8,7 +8,7 @@ public class Driver {
 		System.out.println();
 		System.out.println();
 		
-		System.out.println("-----------------Savings Bank Account Info --------------");
+		System.out.println("----------------- Savings Bank Account Info --------------");
 		System.out.println();
 		Account account;
 		IPayment payment;
