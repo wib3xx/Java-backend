@@ -12,7 +12,7 @@ public class Driver {
 		IPayment payment;
 		System.out.println();
 		
-		System.out.println("========== UPI Movie booking ==========");
+		System.out.println("=========== UPI Movie booking ==========");
 		book = new UPIMovie();
 		payment = new UPIMovie();
 		
