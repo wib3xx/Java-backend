@@ -14,10 +14,10 @@ public class HotelBookingSystem {
 		// System.out.println(" ");
 		System.out.println("=============== GoIbibo Booking Reciept ==============");
 		System.out.println("------------------------------------------------------++");
-		System.out.println("Customer Name: " + customerName);
-		System.out.println("Hotel Name: " + hotelName);
-		System.out.println("Room Type: " + roomType);
-		System.out.println("Booking of Days: " + numOfStay);
+		System.out.println("Customer Name- " + customerName);
+		System.out.println("Hotel Name- " + hotelName);
+		System.out.println("Room Type- " + roomType);
+		System.out.println("Booking of Days- " + numOfStay);
 
 		bookRoom(roomType, room1PricePerDay, room2PricePerDay, numOfStay, customerMob);
 
