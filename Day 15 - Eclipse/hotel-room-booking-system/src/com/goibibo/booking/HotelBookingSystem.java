@@ -61,7 +61,7 @@ public class HotelBookingSystem {
 			System.out.println("You booked Deluxe Room! You need to pay Rs." + (numOfStay * room2PricePerDay));
 			return true;
 		} else {
-			System.out.println("Room Not Available !!");
+			System.out.println("Room Not Available !!!");
 			return false;
 		}
 
