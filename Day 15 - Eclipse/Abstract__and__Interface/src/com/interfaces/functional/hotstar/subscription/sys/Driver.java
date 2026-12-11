@@ -20,8 +20,8 @@ public class Driver {
 		
 		Function<Integer, Integer> disc = (amt) -> amt = amt - (amt * 5/100);
 		
-		System.out.println("Price of Plan: 1000");
-		System.out.println("Discounted Price: "+ disc.apply(1000));
+		System.out.println("Price of Plan:- 1000");
+		System.out.println("Discounted Price:- "+ disc.apply(1000));
 		
 	}
 }
