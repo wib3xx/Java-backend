@@ -10,7 +10,7 @@ public class Driver {
 
 	public static void main(String[] args) {
 		Predicate<Integer> validUser = (plan) -> plan > 499;
-		System.out.println("Is user Authenticated? = "+validUser.test(699));
+		System.out.println("Is user Authenticated?: "+validUser.test(699));
 		
 		Supplier<Integer> otp = () -> 1000 + new Random().nextInt(9000);
 		otp.get();
