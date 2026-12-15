@@ -19,8 +19,6 @@ public class Driver {
 		double bikeEarnings = bp.calculateTotalEarning(5);
 		System.out.println("Bike earnings: Rs. "+ bikeEarnings);
 		
-		
-		
 		ElectricBikePartner ev = new ElectricBikePartner();
 		ev.setName("Vishal Verma");
 		ev.setPartnerId("BLK0003");
