@@ -10,7 +10,7 @@ public class Driver {
 		System.out.println("-------------- Delivery Partner Status ---------------");
 		dp.loginShift();
 		dp.completeOrder();
-		
+	
 		BikePartner bp = new BikePartner();
 		bp.setName("Choudhary");
 		bp.setPartnerId("TOING2");
@@ -29,6 +29,6 @@ public class Driver {
 		double evTotalEarnings = ev.calculateTotalEarnings(6);
 		System.out.println("EV Partner total delivery Earnings Rs."+ evTotalEarnings);
 		ev.greenEco();
-
+		
 	}
 }
