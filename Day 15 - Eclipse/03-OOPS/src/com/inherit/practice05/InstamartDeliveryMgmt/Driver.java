@@ -8,8 +8,7 @@ public class Driver {
 		dp.setPartnerId("INST1");
 		System.out.println(" -------------- Delivery Partner Status -------------");
 		dp.assignShift();
-		dp.completeOrder();
-		
+		dp.completeOrder();	
 		
 		BikePartner bp = new BikePartner();
 		bp.setPartnerName("Vinay");
