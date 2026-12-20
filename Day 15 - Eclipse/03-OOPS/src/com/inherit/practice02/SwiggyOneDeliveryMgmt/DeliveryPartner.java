@@ -7,21 +7,17 @@ public class DeliveryPartner {
 		return partnerName;
 	}
 
-
 	public void setPartnerName(String partnerName) {
 		this.partnerName = partnerName;
 	}
-
 
 	public String getPartnerId() {
 		return partnerId;
 	}
 
-
 	public void setPartnerId(String partnerId) {
 		this.partnerId = partnerId;
 	}
-
 
 	private String partnerId;
 	
