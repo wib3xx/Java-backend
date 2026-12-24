@@ -27,8 +27,6 @@ public class Driver {
 		ev.completeOrder();
 		double totalEvBikeEarnings = ev.calculateTotalEarnings(5);
 		System.out.println("Total Ev Bike Earnings: Rs."+ totalEvBikeEarnings);
-		ev.greenInit();
-
-		
+		ev.greenInit();	
 	}
 }
