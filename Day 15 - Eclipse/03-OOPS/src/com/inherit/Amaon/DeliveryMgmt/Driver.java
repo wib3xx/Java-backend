@@ -26,13 +26,10 @@ public class Driver {
 		ev.assignOrder();
 		ev.completeOrder();
 		double calculateEvEarnings = ev.calculateTotalEarnings(5);
-		System.out.println("EV Earnings without Incentives: Rs."+ calculateEvEarnings);
+		System.out.println("E-V Earnings without Incentives: Rs."+ calculateEvEarnings);
 		double evIncentives = ev.greenDel;
 		System.out.println("Total Green Incentives: Rs."+ evIncentives);
 		double totalEvEarnings = evIncentives + calculateEvEarnings;
-		System.out.println("\nTotal Ev Bike Earnings with Green Incentives: Rs."+ totalEvEarnings);
-		
-		
-		
+		System.out.println("\nTotal Ev Bike Earnings with Green Incentives: Rs."+ totalEvEarnings);		
 	}
 }
