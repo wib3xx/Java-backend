@@ -22,7 +22,7 @@ public class Delivery {
 		EvPartner ev = new EvPartner();
 		ev.setPartnerName("Rohit");
 		ev.setPartnerId("AMA3");
-		System.out.println("\n------------------ E-V Bike Partner ----------------");
+		System.out.println("\n------------------ E-V Bike Partner -----------------");
 		ev.assignOrder();
 		ev.completeOrder();
 		double calEvBikeEarnings = ev.calculateTotalEarnings(5);
